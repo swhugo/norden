@@ -1,0 +1,9 @@
+{
+  "name": "norden",
+  "version": "1.0.0",
+  "description": "Learn Swedish, Norwegian and Danish, Duolingo style",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

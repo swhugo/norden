@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norden – learn Swedish, Norwegian and Danish</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+    <div class="logo">Norden</div>
+    <nav class="langs" id="langs"></nav>
+    <div class="stats">
+        <span title="Day streak">🔥 <b id="streak">0</b></span>
+        <button class="mute" id="mute" title="Sound on/off">🔊</button>
+        <span title="Gems">💎 <b id="gems">0</b></span>
+        <span title="Total XP">⭐ <b id="xp">0</b></span>
+    </div>
+</header>
+
+<div class="voicenote" id="voicenote" hidden></div>
+
+<main id="home">
+    <div class="tabs">
+        <button class="tab active" data-tab="path">Learn</button>
+        <button class="tab" data-tab="play">Play</button>
+        <button class="tab" data-tab="me">Me</button>
+        <button class="tab" data-tab="compare">Compare</button>
+    </div>
+    <section id="path"></section>
+    <section id="compare" hidden></section>
+    <section id="play" hidden></section>
+    <section id="me" hidden></section>
+</main>
+
+<main id="lesson" hidden>
+    <div class="lesson-top">
+        <button class="quit" id="quit" aria-label="Quit lesson">✕</button>
+        <div class="bar"><div class="fill" id="fill"></div></div>
+        <div class="boss" id="boss"></div>
+        <div class="combo" id="combo"></div>
+        <div class="hearts" id="hearts"></div>
+    </div>
+    <div class="stage" id="stage"></div>
+    <footer class="feedback" id="feedback">
+        <div class="fbm" id="fbm"></div>
+        <div class="msg" id="msg"></div>
+        <button class="main-btn" id="action" disabled>Check</button>
+    </footer>
+</main>
+
+<main id="arena" hidden>
+    <div class="arena-top">
+        <button class="quit" id="arenaBack" aria-label="Back">✕</button>
+        <b id="arenaTitle"></b>
+        <span id="arenaScore"></span>
+    </div>
+    <div id="arenaBody"></div>
+</main>
+
+<script src="data.js"></script>
+<script src="games.js"></script>
+<script src="app.js"></script>
+<script src="other-apps.js?v=1" data-pos="bottom-left"></script>
+</body>
+</html>
